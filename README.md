@@ -62,19 +62,6 @@ Sources are evaluated according to the following criteria:
 - **Traceability:** Provides identifiable authorship, publication details, or an original reference.
 - **Reliability:** Prioritizes official documentation and primary sources over unsupported claims.
 
-### Source Inventory
-
-The following table should contain the exact materials imported into the notebook.
-
-| Source | Format | Main contribution |
-|---|---|---|
-| [Insert source title] | PDF / Article | [Insert topic] |
-| [Insert source title] | YouTube | [Insert topic] |
-| [Insert source title] | Website | [Insert topic] |
-| [Insert source title] | PDF / Article | [Insert topic] |
-
-*Only sources actually imported into the notebook should be listed here.*
-
 ## 5. AI Assistant Instructions
 
 The notebook was configured with a specialized system instruction to behave as a senior technical specialist in MES/MOM, Digital Manufacturing, and IT/OT integration, with a focus on pharmaceutical manufacturing.
@@ -159,14 +146,14 @@ mes-digital-manufacturing-second-brain/
 ├── README.md
 │
 ├── study-materials/
-│   ├── mapa-mental.png
-│   ├── apresentacao.pdf
-│   └── guia-estudos.pdf
+│   ├── mapa-mental-1.png
+|   ├── mapa-mental-2.png
+│   ├── Blueprint_da_Pharma_Digital.pptx
+|   ├── Blueprint_da_Pharma_Digital.pdf
+│   └── Guia de Estudos para Líder de MES_ MES_MOM, Manufatura Digital e Validação em Ambientes Regulados.pdf
 │
 └── evidence/
-    ├── notebook-home.png
-    ├── question-isa95.png
-    └── question-mes.png
+    ├── Integridade Farmacêutica Quiz - Google Formulários.pdf
 ```
 
 ## 9. Evidence
